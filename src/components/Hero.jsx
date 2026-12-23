@@ -107,6 +107,21 @@ export default function Hero() {
             {PERSONAL_INFO.intro}
           </motion.p>
 
+          {/* Highlighted Project Pill */}
+          <motion.div variants={itemVariants} className="mt-5">
+            <a
+              href={PERSONAL_INFO.highlightedProject.href}
+              className="group inline-flex flex-wrap items-center gap-2 rounded-xl border border-neutral-200 bg-white/80 px-3.5 py-2 text-xs text-neutral-700 transition-colors hover:border-[#6366f1]/50 dark:border-[#262626] dark:bg-[#141414]/80 dark:text-neutral-300 dark:hover:border-[#6366f1]/60"
+            >
+              <span className="font-mono font-semibold text-[#6366f1]">
+                {PERSONAL_INFO.highlightedProject.label}
+              </span>
+              <span className="text-neutral-400">—</span>
+              <span>{PERSONAL_INFO.highlightedProject.summary}</span>
+              <ArrowRight className="h-3.5 w-3.5 text-[#6366f1] transition-transform duration-200 group-hover:translate-x-0.5" />
+            </a>
+          </motion.div>
+
           {/* CTAs */}
           <motion.div
             variants={itemVariants}

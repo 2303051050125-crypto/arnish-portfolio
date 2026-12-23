@@ -93,7 +93,7 @@ export default function About() {
               </div>
 
               <div className="mt-8 rounded-xl border border-neutral-200 bg-neutral-50 px-4 py-3 font-mono text-xs text-neutral-600 dark:border-[#262626] dark:bg-[#0a0a0a] dark:text-neutral-400">
-                <span className="text-[#6366f1]">focus:</span> AI/ML, Generative AI &amp; Full-Stack Engineering
+                <span className="text-[#6366f1]">focus:</span> AI/ML, Generative AI &amp; Full-Stack Engineering (FogSignal)
               </div>
             </motion.div>
           </SectionReveal>

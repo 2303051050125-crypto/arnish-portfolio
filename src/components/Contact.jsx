@@ -54,7 +54,7 @@ export default function Contact() {
     <section id="contact" className="relative py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="05 / Contact"
+          eyebrow="06 / Contact"
           title="Get in Touch"
           description="Open to software engineering internships, AI/ML collaborations, and full-stack opportunities."
         />

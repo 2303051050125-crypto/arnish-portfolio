@@ -19,7 +19,7 @@ export default function Skills() {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="02 / Technical Skills"
+          eyebrow="03 / Technical Skills"
           title="Engineering Stack"
           description="Languages, frameworks, and tools I use to design backend APIs, AI workflows, and modern web interfaces."
         />
